@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f9f3">
+  <meta name="description" content="知屿地理是 Astrum 制作的离线地理学习工具。了解项目功能、真实界面和历次更新。">
+  <title>知屿地理 · 项目与作者</title>
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/site.css">
+  <script defer src="./content/site.js"></script>
+  <script defer src="./content/releases.js"></script>
+  <script defer src="./js/icons.js"></script>
+  <script defer src="./js/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#overview">跳至正文</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#overview"><img src="./assets/logo.svg" width="40" height="40" alt=""><span data-name>知屿地理</span></a>
+      <nav id="nav" aria-label="页面导航">
+        <a href="#overview" aria-current="location">项目介绍</a>
+        <a href="#features">功能预览</a>
+        <a href="#updates">更新日志</a>
+        <a href="#author">关于作者</a>
+      </nav>
+      <div class="bar-end">
+        <a class="github" data-github hidden><i data-icon="github"></i><span>GitHub 主页</span><i data-icon="arrow-up-right"></i></a>
+        <button class="menu" aria-label="打开导航" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="overview" aria-labelledby="name">
+      <div class="hero">
+        <img class="vista" src="./assets/mountains.webp" alt="" fetchpriority="high" width="3360" height="900">
+        <div class="wrap hero-inner">
+          <div class="copy">
+            <a class="version" id="latest" href="#updates" hidden></a>
+            <h1 id="name" data-name>知屿地理</h1>
+            <p class="tagline" id="tagline"></p>
+            <p class="intro" id="intro"></p>
+            <div class="actions">
+              <a class="primary button" href="#features">探索功能<i data-icon="arrow-right"></i></a>
+              <a class="secondary button" href="#updates"><i data-icon="history"></i>更新日志</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="stats-bg"><dl class="wrap stats" aria-label="项目收录数据" id="stats"></dl></div>
+    </section>
+
+    <section id="features" class="wrap section" aria-labelledby="features-title">
+      <div class="heading">
+        <h2 id="features-title">功能预览</h2>
+        <div id="tabs" class="switches" role="tablist" aria-label="选择功能"></div>
+      </div>
+      <div id="panes"></div>
+      <p id="scope" class="scope"></p>
+    </section>
+
+    <section id="updates" class="updates section" aria-labelledby="updates-title">
+      <div class="wrap">
+        <div class="heading">
+          <h2 id="updates-title">更新日志</h2>
+          <button class="all" id="all" aria-controls="timeline">展开全部</button>
+        </div>
+        <div id="timeline"></div>
+      </div>
+    </section>
+
+    <section id="author" class="wrap section" aria-labelledby="author-title">
+      <div class="heading"><h2 id="author-title">关于作者</h2></div>
+      <article class="author-card">
+        <div class="portrait" id="portrait">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="59" fill="#0b615a"/>
+            <g stroke="#82cbb9" stroke-width="1" fill="none">
+              <circle cx="60" cy="60" r="41" stroke-dasharray="1 4"/>
+              <circle cx="60" cy="60" r="34"/>
+              <path d="M23 23 97 97M23 97 97 23"/>
+            </g>
+            <path fill="#a2e6ce" d="M60 11 69 51 109 60 69 69 60 109 51 69 11 60 51 51Z"/>
+            <path fill="#fff7d9" d="M60 11V60L51 51 11 60H60L51 69 60 109V60L69 69 109 60H60L69 51Z"/>
+            <circle cx="87" cy="28" r="6" fill="#ffbc6d"/>
+          </svg>
+        </div>
+        <div class="bio">
+          <h3 id="hello"></h3>
+          <div id="story"></div>
+          <div class="social">
+            <a data-github hidden><i data-icon="github"></i><span id="handle"></span><i data-icon="arrow-up-right"></i></a>
+            <a id="mail" hidden><i data-icon="mail"></i><span id="address"></span></a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <noscript><p class="wrap">请开启 JavaScript 查看项目资料、界面预览和更新日志。</p></noscript>
+  </main>
+  <footer><div class="wrap footer-inner"><span id="credit"></span><a href="#overview">回到顶部<i data-icon="arrow-up"></i></a></div></footer>
+  <dialog id="zoom" aria-labelledby="caption">
+    <div class="zoomBar">
+      <strong id="caption"></strong>
+      <button id="size" aria-label="查看原图"><i data-icon="expand"></i></button>
+      <button id="dismiss" aria-label="关闭预览"><i data-icon="x"></i></button>
+    </div>
+    <div class="zoomBody"></div>
+  </dialog>
+</body>
+</html>
